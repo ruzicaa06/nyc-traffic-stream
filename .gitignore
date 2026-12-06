@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Maven
+flink-app/target/
+
+# Dataset
+data/*
+!data/.gitkeep
+
+# Experimental results
+runs/*
+!runs/.gitkeep
+
+# Environment variables
+.env
